@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "marketplace-lister": {
+      "command": "uv",
+      "cwd": "${PLUGIN_ROOT}",
+      "args": [
+        "run",
+        "--project",
+        "runtime",
+        "--frozen",
+        "--no-dev",
+        "--no-editable",
+        "--quiet",
+        "scripts/server.py"
+      ],
+      "type": "stdio"
+    }
+  }
+}

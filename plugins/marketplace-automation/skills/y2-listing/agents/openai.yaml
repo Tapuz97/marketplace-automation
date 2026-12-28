@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yad2 Listing and Pricing"
+  short_description: "Research Israeli prices and write Hebrew Yad2 copy"
+  default_prompt: "Use $y2-listing to write a short Hebrew Yad2 ad from these attached photos and recommend an asking price."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yad2 Workflow"
+  short_description: "Prepare photos, Hebrew copy and pricing for Yad2"
+  default_prompt: "Use $y2-workflow to prepare a Yad2 package from these attached photos in this session workspace. Stop before posting."

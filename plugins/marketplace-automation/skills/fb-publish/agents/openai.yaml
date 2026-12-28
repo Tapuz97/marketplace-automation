@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish on Facebook Marketplace"
+  short_description: "Submit an authorized listing and verify its status"
+  default_prompt: "Use $fb-publish to verify the submission status of the Facebook Marketplace listing prepared in this session."

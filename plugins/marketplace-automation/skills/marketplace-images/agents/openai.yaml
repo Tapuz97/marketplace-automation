@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketplace Images"
+  short_description: "Prepare studio photos for Facebook Marketplace and Yad2"
+  default_prompt: "Use $marketplace-images to create a studio gallery from these attached photos in this session workspace. Preserve wear and label details."

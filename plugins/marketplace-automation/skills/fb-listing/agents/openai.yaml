@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook Marketplace Copy and Pricing"
+  short_description: "Draft Hebrew listings and compare Israeli asking prices"
+  default_prompt: "Use $fb-listing to draft a Hebrew Facebook Marketplace listing from these attached photos and recommend an asking price."

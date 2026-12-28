@@ -1,0 +1,4 @@
+interface:
+  display_name: "Publish on Yad2"
+  short_description: "Submit a verified Yad2 listing on the free plan"
+  default_prompt: "Use $y2-publish to post the listing prepared in this session on Yad2 for free and verify its status."

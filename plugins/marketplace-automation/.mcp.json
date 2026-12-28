@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "marketplace-lister": {
+      "command": "uv",
+      "cwd": "./",
+      "args": [
+        "run",
+        "--project",
+        "runtime",
+        "--frozen",
+        "--no-dev",
+        "--no-editable",
+        "--quiet",
+        "scripts/server.py"
+      ]
+    }
+  }
+}

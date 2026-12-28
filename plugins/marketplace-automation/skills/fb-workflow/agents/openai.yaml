@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook Marketplace Workflow"
+  short_description: "Prepare a complete Facebook Marketplace listing package"
+  default_prompt: "Use $fb-workflow to prepare a Facebook Marketplace package from these attached photos in this session workspace. Stop before publishing."
