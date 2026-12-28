@@ -1,6 +1,6 @@
 {
   "name": "marketplace-automation",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Refine attached product photos, research Israeli asking prices, draft Hebrew listings and publish on request through connected Chrome.",
   "mcpServers": {
     "marketplace-lister": {
