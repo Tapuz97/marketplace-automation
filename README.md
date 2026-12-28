@@ -109,3 +109,9 @@ uv run --project plugins/marketplace-automation/runtime --frozen --extra dev pyt
 The suite covers attachment intake, image masks, listing packages, local MCP calls, seller search and publication checkpoints. The Chrome test intercepts requests with a local fixture. Tests never submit ads or require a seller login.
 
 This independent project has no affiliation with Meta or Yad2.
+
+## Host compatibility and updates
+
+The plugin root is [plugins/marketplace-automation](plugins/marketplace-automation). Point external catalogs at that subdirectory. It contains the portable Agent Plugins manifest, Codex compatibility files, Claude Code and Cursor manifests, and a Gemini CLI extension. The same seven skills and local server are shared by all hosts. The server requires a local executor with uv and Python 3.12. Browser and image tools are supplied by the host.
+
+[GitHub Actions](https://github.com/Tapuz97/marketplace-automation/actions/workflows/refresh.yml) checks pushes to main and pull requests. At 04:37 UTC daily or on manual dispatch from main, it resolves PyPI updates within the declared dependency ranges. It verifies lockfile origins and SHA-256 metadata, validates host manifests and runs the existing fixture suite. Only a changed, passing lockfile and the corresponding plugin patch version are committed. Installed clients update separately. This workflow never signs in to a seller account, submits an ad or changes platform settings.
