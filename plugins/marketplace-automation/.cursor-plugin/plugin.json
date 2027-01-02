@@ -4,7 +4,7 @@
     "name": "Tapuz97"
   },
   "description": "Refine attached product photos, research Israeli asking prices, draft Hebrew listings and publish on request through connected Chrome.",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "displayName": "Marketplace Automation",
   "mcpServers": "./.cursor-plugin/mcp.json"
 }
